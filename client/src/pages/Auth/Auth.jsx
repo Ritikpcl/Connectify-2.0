@@ -118,7 +118,7 @@ const Auth = () => {
             <input
               required
               type="text"
-              placeholder="Username"
+              placeholder="Email"
               className="infoInput"
               name="username"
               value={data.username}
